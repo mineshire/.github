@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://mineshire.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn.mineshire.com/uploads/cugmzzv6/mcepcm.gif" alt="Mineshire" width="120" style="border-radius: 12px; margin-right: 15px;">
+    <img src="https://raw.githubusercontent.com/mineshire/.github/6666d4d2feeaae6ae00b23f19e1b90e0035fccb4/profile/assets/mineshire-texted.svg" alt="Mineshire" height="120" style="border-radius: 12px; margin-right: 15px;">
   </a>
 </p>
 
